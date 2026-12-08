@@ -15,7 +15,7 @@ back_to_top_text: "Back to top"
 # Update once per year at handover.
 current_conference:
   name: "ICER 2027"
-  url: "https://icer2027.acm.org/"   # TODO: confirm once the 2027 site is live
+  url: "https://icer.acm.org/2027"
   details: "Sacramento, California, USA, 2–5 August 2027"
 
 callouts:
